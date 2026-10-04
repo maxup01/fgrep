@@ -94,9 +94,3 @@ src/
 ├── handler.rs   # walks the tree, matches & highlights paths
 └── lib.rs       # module wiring
 ```
-
----
-
-## License
-
-Licensed under the [Apache License, Version 2.0](LICENSE).
